@@ -1,32 +1,42 @@
-# React + TypeScript + Vite
+# AIR Lab Website Prototype (`AIR-proto`)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Interactive website prototype for the **Artificial Intelligence Research Lab (AIR Lab)**, Department of Computer Science & Information Technology, NED University of Engineering & Technology.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Interactive 3D Hero & Graphics**: Powered by **Spline** (`@splinetool/react-spline`) and **Three.js** (`Logo3D.tsx`, `NodeNetwork.tsx`, `FloatingTechObjects.tsx`).
+- **Structured Research Sections**: Data-driven sections for team members, interns, projects, publications, collaborations, blogs, and gallery (`src/data/*.json`).
+- **Theme Switching & Motion**: Light/dark theme switcher (`ThemeProvider.tsx`) with Framer Motion animations and custom cursor interactions.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Framework**: React 19, TypeScript, Vite 8, React Router DOM 7
+- **3D & Animation**: `@splinetool/react-spline`, Three.js, Framer Motion
+- **Styling & Linting**: Tailwind CSS v4, Oxlint
 
-## Expanding the Oxlint configuration
+## Prerequisites
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+- **Node.js** 20+ and **npm**
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+## Installation & Usage
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/Ali-HF/AIR-proto.git
+cd AIR-proto
+
+# 2. Install dependencies
+npm install
+
+# 3. Start the development server
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+### Available Scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start Vite development server |
+| `npm run build` | Type-check (`tsc -b`) and build static bundle |
+| `npm run preview` | Preview the production build locally |
+| `npm run lint` | Run Oxlint |
